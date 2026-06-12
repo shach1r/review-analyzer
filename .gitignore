@@ -1,0 +1,19 @@
+# секреты — НИКОГДА не коммитить
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# выходные файлы (кроме примера в examples/)
+/analyzed.xlsx
+*.tmp
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
